@@ -1,0 +1,31 @@
+.switch {
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  background: #d0d0d0;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.25s ease;
+  padding: 0;
+}
+
+.checked {
+  background: var(--color-success);
+}
+
+.thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.25s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.checked .thumb {
+  transform: translateX(20px);
+}
